@@ -3,6 +3,12 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --text-primary: #a39e9e;
+  --bg-primary: #71c498;
+  --button-text: #2a2b2d;
+  --text-white: #f2f2f2;
+  --bg-secondary: #06211e;
 }
 
 @theme inline {
@@ -23,4 +29,32 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.scrollbar-custom {
+  overflow-y: auto;
+}
+
+.scrollbar-custom::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #0b2d29;
+  border-radius: 8px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #71c498;
+  border-radius: 8px;
+  border: 2px solid #0b2d29;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+  background-color: #71c498;
+}
+
+.scrollbar-custom {
+  scrollbar-width: thin;
+  scrollbar-color: #71c498 #0b2d29;
 }
